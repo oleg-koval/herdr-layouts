@@ -1,0 +1,38 @@
+{
+  "id": "root", "type": "row", "titlebar": "none", "traffic_lights": [12, 16],
+  "background": "canvas", "terminal_padding": [14, 12], "divider": { "width": 1, "color": "border" },
+  "children": [
+    { "id": "sidebar", "type": "column", "size": { "px": 210 }, "min": 76, "max": 420, "background": "chrome", "resizable": false,
+      "children": [
+        { "id": "brand", "type": "block", "size": { "px": 46 }, "window_drag": true, "content": { "mod": "workspace-chrome" } },
+        { "id": "sidebar-lists", "type": "column", "children": [
+          { "id": "spaces", "type": "block", "size": { "weight": 1 }, "min": 90, "content": { "mod": "spaces" } },
+          { "id": "agent-queue", "type": "block", "size": { "weight": 1 }, "min": 90, "content": { "mod": "fielddesk-queue" } }
+        ] },
+        { "id": "sidebar-footer", "type": "block", "size": { "px": 69 }, "content": { "mod": "workspace-chrome", "props": { "footer": true } } }
+      ] },
+    { "id": "work", "type": "column", "resizable": false, "children": [
+        { "id": "tabs", "type": "block", "size": { "px": 42 }, "window_drag": true, "content": { "mod": "tabs" } },
+        { "id": "repo-strip", "type": "block", "size": { "px": 36 }, "content": { "mod": "fielddesk-repo" } },
+        { "id": "work-body", "type": "row", "padding": 8, "gap": 8, "children": [
+            { "id": "main", "type": "block", "content": { "tab": "active", "pane": {
+                "gap": 8, "radius": 6, "background": "background", "lone": true,
+                "border": { "width": 1, "color": "border" }, "focus": { "width": 1, "color": "accent" },
+                "header": { "content": { "mod": "pane" }, "height": 30, "position": "top", "reveal": "always" }
+              } } },
+            { "id": "panel", "type": "column", "hidden": true, "size": { "px": 340 }, "min": 280, "max": 900,
+              "children": [{ "id": "panel-body", "type": "stack", "active": "files", "children": [
+                { "id": "files", "type": "block", "content": { "mod": "files" } },
+                { "id": "changes", "type": "block", "content": { "mod": "better-changes" } }
+              ] }] }
+          ] },
+        { "id": "status", "type": "block", "size": { "px": 28 }, "content": { "mod": "workspace-status" } }
+      ] },
+    { "id": "fielddesk-rail", "type": "column", "size": { "px": 260 }, "min": 230, "max": 420, "resizable": false,
+      "children": [
+        { "id": "attention", "type": "block", "content": { "mod": "fielddesk-attention" } },
+        { "id": "handoff", "type": "block", "size": { "px": 190 }, "content": { "mod": "fielddesk-handoff" } }
+      ] },
+    { "id": "two-up", "type": "block", "size": { "px": 0 }, "content": { "mod": "two-up" } }
+  ]
+}
