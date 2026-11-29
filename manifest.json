@@ -1,0 +1,12 @@
+{
+  "before": "30fe658c946d21e4d3d86218ce7a0a4c03d32494",
+  "after": "21fa5327dfc81537d9ff27e4f24250a3e62270a7",
+  "parts": [
+    {
+      "name": "Public Fielddesk footer",
+      "desktop_before": "before.png",
+      "desktop_after": "after.png",
+      "mobile_applicable": false
+    }
+  ]
+}
