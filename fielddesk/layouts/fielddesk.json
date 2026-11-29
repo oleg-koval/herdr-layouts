@@ -26,7 +26,10 @@
                 { "id": "changes", "type": "block", "content": { "mod": "better-changes" } }
               ] }] }
           ] },
-        { "id": "status", "type": "block", "size": { "px": 28 }, "content": { "mod": "workspace-status" } }
+        { "id": "status", "type": "row", "size": { "px": 28 }, "children": [
+          { "id": "workspace-status-info", "type": "block", "content": { "mod": "workspace-status" } },
+          { "id": "machine-status", "type": "block", "size": { "px": 250 }, "content": { "mod": "fielddesk-machine-status" } }
+        ] }
       ] },
     { "id": "fielddesk-rail", "type": "column", "size": { "px": 260 }, "min": 230, "max": 420, "resizable": false,
       "children": [
