@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "oleg-koval/fielddesk",
+  "name": "Fielddesk Layout",
+  "source": {
+    "type": "git",
+    "url": "https://github.com/oleg-koval/herdr-layouts.git",
+    "ref": "refs/heads/main",
+    "path": "fielddesk"
+  },
+  "provides": {
+    "layouts": [
+      "fielddesk"
+    ]
+  },
+  "requires": {
+    "packs": {
+      "oleg-koval/fielddesk-tools": {},
+      "oleg-koval/two-up": {}
+    }
+  }
+}
