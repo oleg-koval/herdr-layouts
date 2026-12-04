@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "oleg-koval/shared",
+  "name": "Shared Layout",
+  "source": {
+    "type": "git",
+    "url": "https://github.com/oleg-koval/herdr-layouts.git",
+    "ref": "refs/heads/main",
+    "path": "shared"
+  },
+  "provides": {
+    "layouts": [
+      "shared"
+    ]
+  },
+  "requires": {
+    "packs": {
+      "oleg-koval/compact-header": {},
+      "oleg-koval/agent-brief": {},
+      "oleg-koval/two-up": {}
+    }
+  }
+}

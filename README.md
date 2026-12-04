@@ -12,8 +12,9 @@ Two workspace layouts for [Herdr Desktop](https://github.com/herdrdev/herdr-app)
 ## Install
 
 1. Open the recipe and install its required [Herdr Mods](https://github.com/oleg-koval/herdr-mods) packs.
-2. Copy the selected recipe's `layouts/` files into your Herdr app home's `layouts/` directory. Pick a new name if the destination already exists.
-3. In a running Herdr window, switch with `herdr-app do layout.switch --name fielddesk` or `herdr-app do layout.switch --name shared`.
+2. Copy the selected recipe's `layouts/` files into your Herdr app home's `layouts/` directory. Keep the original filename so the pack registration below applies.
+3. Register the pack by copying `herdr.json` into `packs/oleg-koval/fielddesk/` or `packs/oleg-koval/shared/` under your Herdr app home.
+4. In a running Herdr window, switch with `herdr-app do layout.switch --name fielddesk` or `herdr-app do layout.switch --name shared`.
 
 The recipes were extracted from a working Herdr Desktop 0.1.17 setup on macOS. Each layout uses Herdr's bundled components for tabs, panes and spaces.
 
